@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
-import host from "@/assets/host.jpg";
 import logoAsset from "@/assets/logo.png.asset.json";
 const logo = logoAsset.url;
+const host = logoAsset.url;
 import { HEADLINE, HOST_NAME, LEARN_ITEMS, WHATSAPP_URL } from "@/config";
 
 export const Route = createFileRoute("/")({
