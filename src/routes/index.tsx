@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import logoAsset from "@/assets/logo.png.asset.json";
-const logo = logoAsset.url;
+import brandAsset from "@/assets/brand.jpg.asset.json";
+const logo = brandAsset.url;
 const host = logoAsset.url;
 import { HEADLINE, HOST_NAME, LEARN_ITEMS, WHATSAPP_URL } from "@/config";
 
@@ -22,7 +23,7 @@ function Index() {
   return (
     <main className="glow-bg flex min-h-dvh items-center justify-center px-4 py-5">
       <div className="fade-in w-full max-w-[440px] rounded-3xl border border-border bg-card px-6 py-6 text-center shadow-2xl short:py-4">
-        <img src={logo} alt="Soloneur logo" width={40} height={40} className="mx-auto h-9 w-9 object-contain" />
+        <img src={logo} alt="Soloneur logo" width={40} height={40} className="mx-auto h-9 w-9 object-contain rounded-md" />
         <img
           src={host}
           alt={`Portrait of ${HOST_NAME}, webinar host`}
@@ -61,7 +62,7 @@ function Index() {
         </a>
         <p className="mt-2.5 text-xs text-muted-foreground">One Click · Direct WhatsApp Access</p>
         <footer className="mt-5 flex items-center justify-center gap-2 border-t border-border pt-4 text-xs text-muted-foreground">
-          <img src={logo} alt="" width={16} height={16} className="h-4 w-4 object-contain" />
+          <img src={logo} alt="" width={16} height={16} className="h-4 w-4 object-contain rounded-md" />
           Powered by Soloneur
         </footer>
       </div>
