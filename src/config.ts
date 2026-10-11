@@ -1,6 +1,6 @@
 // Edit page content here.
 export const PHONE_NUMBER = "917986988243"; // country code + number, digits only
-export const HOST_NAME = "[YOUR NAME]";
+export const HOST_NAME = "Ritik";
 export const HEADLINE = "Learn How to Create 5 Income Streams Using AI in 2026";
 // Safer alternative to test: "Learn 5 Ways to Use AI in 2026"
 export const LEARN_ITEMS = [
